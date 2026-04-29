@@ -47,4 +47,6 @@ preferences, and temperature-based activity trends.
 | Habitats | Forest & Grassland |
 
 ## 🔗 Dataset Source
-[Bird Monitoring Data — Kaggle](https://www.kaggle.com/)
+## 🔗 Dataset Source
+Data analyzed during internship at LABMENTIX.
+Raw dataset not included for confidentiality.
