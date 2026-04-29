@@ -46,7 +46,7 @@ preferences, and temperature-based activity trends.
 | Columns | 32 |
 | Habitats | Forest & Grassland |
 
-## 🔗 Dataset Source
+
 ## 🔗 Dataset Source
 Data analyzed during internship at LABMENTIX.
 Raw dataset not included for confidentiality.
